@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://atomicspallation.github.io/Radrulemap/sitemap.xml
